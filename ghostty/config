@@ -1,0 +1,41 @@
+# --- Theme ---
+#theme = Adwaita
+theme = Argonaut
+
+# --- Typography & Spacing ---
+font-family = JetBrainsMono Nerd Font Mono
+font-size = 13
+# Add vertical line-height breathing room (removes cramped feeling)
+adjust-cell-height = 18%
+font-thicken = true
+
+# Ligatures & Font Features for JetBrains Mono
+font-feature = calt
+font-feature = liga
+font-feature = zero
+
+# --- Window Aesthetics & Opacity ---
+# 0.90 gives wallpaper ambient tint without text bleed from other apps
+background-opacity = 0.90
+background-blur-radius = 20
+window-padding-x = 16
+window-padding-y = 16
+window-padding-balance = true
+window-padding-color = background
+window-decoration = false
+
+# --- Cursor Aesthetics ---
+cursor-style = block
+cursor-style-blink = true
+cursor-color = #00d8eb
+cursor-opacity = 0.9
+
+# --- Split Panes & Multitasking ---
+# Dims inactive terminal splits to focus on the active pane
+unfocused-split-opacity = 0.85
+split-divider-color = #2a2f45
+
+# --- Behavior ---
+copy-on-select = clipboard
+confirm-close-surface = false
+bell-features = system
